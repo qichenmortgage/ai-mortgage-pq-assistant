@@ -1,0 +1,8 @@
+# Virtual environment folder
+venv/
+# Environment variables (API Keys, etc.) - CRITICAL
+.env
+# Client data and private files
+knowledge_base/
+# Streamlit local cache
+.streamlit/
